@@ -1,0 +1,5 @@
+#Ignoring all unrequired files
+
+.venv/
+venv/
+env/
